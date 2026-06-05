@@ -1,0 +1,5 @@
+The ingredients and preparation of this paste are one of the most tightly-guarded secrets of the Empire.
+
+The paste has bright red color, a smooth texture, a pleasant taste, and an aromatic smell.  However, it is highly addictive without giving anything but a mild narcotic experience.  Prolonged consumption results in increased muscle growth, healthy skin, glossy hair, and guarantees addiction.  Withdrawal symptoms include *simultaneous* extreme nausea, vomiting, bleeding from all sensitive orifices, extreme light sensitivity, muscle spasms, restless leg syndrome, and a strong urge to gamble.
+
+It is fed to the Myrmidons, the elite troops, in order to compensate for their pre-pubescent castration and to eliminate the risk of them ever defecting.  It is fed to the Death Maidens for similar reasons.

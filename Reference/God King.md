@@ -1,0 +1,7 @@
+Roiker, God King, First and Only of His Name
+
+Few in this world truly have magic.  Of all you have ever met that claimed magical powers, all were charlatans.  The great wizard who could divine the future and see far away?  Merely a wealthy merchant with access to flash powder and frequent reports from the captains of his ships as they return from their journeys. And, of course, a penchant for dressing in impressive robes.  The witch of the East Woods?  Merely an old woman with an extensive knowledge of herbs, fungi, and such.  And a strong intolerance for people who try to tell her how to behave or try to control what she does.  Purveyors of tricks and sleight of hand abound.  Frauds claiming to teach magic have stolen the coin of many a naive student.
+
+Some go so far as to believe that magic doesn't exist at all.  You, however, know different.  There are a few with real magic, but even those with only a hint of it can amass great power.
+
+Roiker of [[Kipkorkintor]], most likely, is one of them.  While many of the words in the Scriptures are fabrications, it is undeniable that Roiker rose from anonymity and, against all odds, unified the warring city states of the Old World Empire with might and miracles.  He has been alive since before your grandfather was born, yet all accounts claim him as young and fit as you are, if not more.

@@ -1,0 +1,5 @@
+The Imperial City.
+
+An old city, prominent in the Old Empire.  Like the cities Yirvan, Kosh, Vallek, it became an isolated city state after the shattering of the Old Empire.  Unlike those cities, it was the home of [[God King|Roiker]], who would rise to be God King.
+
+The name "Kipkorkintor" basically translates to "3 by 3 and by 3 again" in a language that was old to the Old Empire.  Some of this legacy has remained, as 3 is treated as a special number in the culture of the God King's Empire.  It is not literally holy, more treated with a fondness and used as a default.  Rather than either/or choices, people tend to provide A/B/Other to give 3 choices.  e.g. "On one hand, what you say brings up a good point.  On the other hand, the way you say it makes you a mean person.  But in our hearts, who knows what the God King would say about it."  3x3 is the default size of anything square, whether it be in cubits, yards, inches, etc.  A diameter of 3 is the default.  Anywhere 3 is not suitable, a multiple of 3 is commonly used instead.
